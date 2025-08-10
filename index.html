@@ -130,9 +130,141 @@
         </div>
       </aside>
 
-      <div class="main"></div>
+      <div class="main">
+        <nav class="navbar navbar-expand px-4 py-3">
+          <form action="#" class="d-none d-sm-inline-block">
+            <div class="input-group input-group-navbar">
+              <input
+                type="text"
+                class="form-control border-0 rounded-0 pe-0"
+                placeholder="Search..."
+                aria-label="Search"
+              />
+              <button class="btn border-0 rounded-0" type="button">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </form>
+          <div class="navbar-collapse collapse">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item dropdown">
+                <a href="#" data-bs-toggle="dropdown" class="nav-icon pe-md-0">
+                  <img src="/account.jpg" alt="" class="avatar img-fluid" />
+                </a>
+                <div
+                  class="dropdown-menu dropdown-menu-end rounded-0 border-0 shadow mt-3"
+                >
+                  <a href="#" class="dropdown-item">
+                    <i class="fa-solid fa-database"></i>
+                    <span>Analytics</span>
+                  </a>
+                  <a href="#" class="dropdown-item">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Settings</span>
+                  </a>
+                  <div class="dropdown-divider"></div>
+                  <a href="#" class="dropdown-item">
+                    <i class="fa-solid fa-circle-question"></i>
+                    <span>Help Center</span>
+                  </a>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </nav>
+        <main class="content px-3 py-4">
+          <div class="container-fluid">
+            <div class="mb-3">
+              <h3 class="fw-bold fs-4 mb-3">Admin Dashboard</h3>
+              <div class="row">
+                <div class="col-12 col-md-4">
+                  <div class="card shadow">
+                    <div class="card-body py-4">
+                      <h6 class="mb-2 fw-bold">Member Progress</h6>
+                      <p class="fw-bold mb-2">$80,2348</p>
+                      <div class="mb-0">
+                        <span class="bagde text-success me-2"> +9.0%% </span>
+                        <span class="fw-bold">Since Last Month</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-4">
+                  <div class="card shadow">
+                    <div class="card-body py-4">
+                      <h6 class="mb-2 fw-bold">Member Progress</h6>
+                      <p class="fw-bold mb-2">$80,2348</p>
+                      <div class="mb-0">
+                        <span class="bagde text-success me-2"> +9.0%% </span>
+                        <span class="fw-bold">Since Last Month</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-4">
+                  <div class="card shadow">
+                    <div class="card-body py-4">
+                      <h6 class="mb-2 fw-bold">Member Progress</h6>
+                      <p class="fw-bold mb-2">$80,2348</p>
+                      <div class="mb-0">
+                        <span class="bagde text-success me-2"> +9.0%% </span>
+                        <span class="fw-bold">Since Last Month</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-12 col-md-7">
+                  <h3 class="fw-bold fs-4 my-3">Users</h3>
+                  <table class="table table-striped">
+                   <table class="table">
+                    <thead>
+                      <tr>
+                        <th scope="col">#</th>
+                        <th scope="col">First</th>
+                        <th scope="col">Last</th>
+                        <th scope="col">Handle</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row">1</th>
+                        <td>Mark</td>
+                        <td>Otto</td>
+                        <td>@mdo</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">2</th>
+                        <td>Jacob</td>
+                        <td>Thornton</td>
+                        <td>@fat</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">3</th>
+                        <td>John</td>
+                        <td>Doe</td>
+                        <td>@social</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="col-12 col-md-5">
+                  <h3 class="fw-bold fs-4 my-3">
+                    Reports Overview
+                  </h3>
+                  <canvas id="radar-chart" width="800" height="600"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
     </div>
 
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
